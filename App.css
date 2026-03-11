@@ -1,0 +1,35 @@
+.hero-name{
+font-size:70px;
+font-weight:900;
+color:#ffffff;
+letter-spacing:2px;
+}
+
+.hero-role{
+color:#FFB400;
+font-size:18px;
+margin-top:10px;
+letter-spacing:3px;
+}
+
+.hero-about{
+color:#a1a1a1;
+margin-top:20px;
+max-width:500px;
+line-height:1.7;
+}
+
+/* image floating animation */
+
+.profile-container img{
+width:350px;
+border-radius:25px;
+border:3px solid #FFB400;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0px);}
+}
